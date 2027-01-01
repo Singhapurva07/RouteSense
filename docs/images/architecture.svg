@@ -1,0 +1,110 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="1200" viewBox="0 0 1600 1200" font-family="Inter,Segoe UI,Helvetica,Arial,sans-serif">
+<defs><marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#8ea0cc"/></marker></defs>
+<rect width="1600" height="1200" rx="24" fill="#0b1020"/>
+<text x="40" y="56" font-size="32" fill="#e8ecf6" font-weight="700" text-anchor="start">RouteSense architecture</text>
+<rect x="40" y="100" width="330" height="90" rx="14" fill="#141b30" stroke="#3b6cf6" stroke-width="2"/>
+<text x="205.0" y="139.0" font-size="21" fill="#e8ecf6" font-weight="700" text-anchor="middle">Dashboard</text>
+<text x="205.0" y="167.0" font-size="16" fill="#93a0bd" font-weight="400" text-anchor="middle">HTML, JavaScript, SVG map</text>
+<rect x="480" y="100" width="330" height="90" rx="14" fill="#141b30" stroke="#3b6cf6" stroke-width="2"/>
+<text x="645.0" y="139.0" font-size="21" fill="#e8ecf6" font-weight="700" text-anchor="middle">Flask server</text>
+<text x="645.0" y="167.0" font-size="16" fill="#93a0bd" font-weight="400" text-anchor="middle">/analyze  ·  /stream (live events)</text>
+<rect x="920" y="100" width="260" height="90" rx="14" fill="#141b30" stroke="#22c55e" stroke-width="2"/>
+<text x="1050.0" y="139.0" font-size="21" fill="#e8ecf6" font-weight="700" text-anchor="middle">Intake agent</text>
+<text x="1050.0" y="167.0" font-size="16" fill="#93a0bd" font-weight="400" text-anchor="middle">reads the request</text>
+<rect x="1290" y="100" width="270" height="90" rx="14" fill="#141b30" stroke="#22c55e" stroke-width="2"/>
+<text x="1425.0" y="139.0" font-size="21" fill="#e8ecf6" font-weight="700" text-anchor="middle">Router agent</text>
+<text x="1425.0" y="167.0" font-size="16" fill="#93a0bd" font-weight="400" text-anchor="middle">picks agents</text>
+<path d="M370 130H478" fill="none" stroke="#8ea0cc" stroke-width="2" marker-end="url(#a)"/>
+<path d="M480 162H372" fill="none" stroke="#8ea0cc" stroke-width="2" marker-end="url(#a)" stroke-dasharray="7 5"/>
+<text x="425" y="214" font-size="15" fill="#93a0bd" font-weight="400" text-anchor="middle">live agent status</text>
+<path d="M810 145H918" fill="none" stroke="#8ea0cc" stroke-width="2" marker-end="url(#a)"/>
+<path d="M1180 145H1288" fill="none" stroke="#8ea0cc" stroke-width="2" marker-end="url(#a)"/>
+<rect x="30" y="260" width="1540" height="190" rx="18" fill="none" stroke="#33406a" stroke-width="2" stroke-dasharray="8 6"/>
+<text x="52" y="292" font-size="16" fill="#93a0bd" font-weight="700" text-anchor="start">SIGNAL AGENTS</text>
+<path d="M1425 190V258" fill="none" stroke="#8ea0cc" stroke-width="2" marker-end="url(#a)"/>
+<rect x="52" y="320" width="200" height="100" rx="14" fill="#141b30" stroke="#f5b301" stroke-width="2"/>
+<text x="152.0" y="364.0" font-size="21" fill="#e8ecf6" font-weight="700" text-anchor="middle">Weather</text>
+<text x="152.0" y="392.0" font-size="16" fill="#93a0bd" font-weight="400" text-anchor="middle">conditions</text>
+<rect x="268" y="320" width="200" height="100" rx="14" fill="#141b30" stroke="#f5b301" stroke-width="2"/>
+<text x="368.0" y="364.0" font-size="21" fill="#e8ecf6" font-weight="700" text-anchor="middle">News</text>
+<text x="368.0" y="392.0" font-size="16" fill="#93a0bd" font-weight="400" text-anchor="middle">recent events</text>
+<rect x="484" y="320" width="200" height="100" rx="14" fill="#141b30" stroke="#f5b301" stroke-width="2"/>
+<text x="584.0" y="364.0" font-size="21" fill="#e8ecf6" font-weight="700" text-anchor="middle">Port Intel</text>
+<text x="584.0" y="392.0" font-size="16" fill="#93a0bd" font-weight="400" text-anchor="middle">congestion</text>
+<rect x="700" y="320" width="200" height="100" rx="14" fill="#141b30" stroke="#f5b301" stroke-width="2"/>
+<text x="800.0" y="364.0" font-size="21" fill="#e8ecf6" font-weight="700" text-anchor="middle">Geopolitical</text>
+<text x="800.0" y="392.0" font-size="16" fill="#93a0bd" font-weight="400" text-anchor="middle">security</text>
+<rect x="916" y="320" width="200" height="100" rx="14" fill="#141b30" stroke="#f5b301" stroke-width="2"/>
+<text x="1016.0" y="364.0" font-size="21" fill="#e8ecf6" font-weight="700" text-anchor="middle">Historical</text>
+<text x="1016.0" y="392.0" font-size="16" fill="#93a0bd" font-weight="400" text-anchor="middle">delay patterns</text>
+<rect x="1132" y="320" width="200" height="100" rx="14" fill="#141b30" stroke="#f5b301" stroke-width="2"/>
+<text x="1232.0" y="364.0" font-size="21" fill="#e8ecf6" font-weight="700" text-anchor="middle">Memory</text>
+<text x="1232.0" y="392.0" font-size="16" fill="#93a0bd" font-weight="400" text-anchor="middle">past analyses</text>
+<rect x="1348" y="320" width="200" height="100" rx="14" fill="#141b30" stroke="#f5b301" stroke-width="2"/>
+<text x="1448.0" y="364.0" font-size="21" fill="#e8ecf6" font-weight="700" text-anchor="middle">Vessel</text>
+<text x="1448.0" y="392.0" font-size="16" fill="#93a0bd" font-weight="400" text-anchor="middle">route and ETA</text>
+<rect x="52" y="510" width="200" height="80" rx="14" fill="#141b30" stroke="#475569" stroke-width="2"/>
+<text x="152.0" y="544.0" font-size="21" fill="#e8ecf6" font-weight="700" text-anchor="middle">OpenWeatherMap</text>
+<text x="152.0" y="572.0" font-size="16" fill="#93a0bd" font-weight="400" text-anchor="middle">live weather</text>
+<rect x="268" y="510" width="632" height="80" rx="14" fill="#141b30" stroke="#475569" stroke-width="2"/>
+<text x="584.0" y="544.0" font-size="21" fill="#e8ecf6" font-weight="700" text-anchor="middle">Tavily</text>
+<text x="584.0" y="572.0" font-size="16" fill="#93a0bd" font-weight="400" text-anchor="middle">news and web search</text>
+<rect x="916" y="510" width="416" height="80" rx="14" fill="#141b30" stroke="#475569" stroke-width="2"/>
+<text x="1124.0" y="544.0" font-size="21" fill="#e8ecf6" font-weight="700" text-anchor="middle">MySQL</text>
+<text x="1124.0" y="572.0" font-size="16" fill="#93a0bd" font-weight="400" text-anchor="middle">history and memory</text>
+<rect x="1348" y="510" width="200" height="80" rx="14" fill="#141b30" stroke="#475569" stroke-width="2"/>
+<text x="1448.0" y="544.0" font-size="21" fill="#e8ecf6" font-weight="700" text-anchor="middle">AISStream</text>
+<text x="1448.0" y="572.0" font-size="16" fill="#93a0bd" font-weight="400" text-anchor="middle">optional</text>
+<path d="M152 508V422" fill="none" stroke="#8ea0cc" stroke-width="2" marker-end="url(#a)"/>
+<path d="M368 508V422" fill="none" stroke="#8ea0cc" stroke-width="2" marker-end="url(#a)"/>
+<path d="M584 508V422" fill="none" stroke="#8ea0cc" stroke-width="2" marker-end="url(#a)"/>
+<path d="M800 508V422" fill="none" stroke="#8ea0cc" stroke-width="2" marker-end="url(#a)"/>
+<path d="M1016 508V422" fill="none" stroke="#8ea0cc" stroke-width="2" marker-end="url(#a)"/>
+<path d="M1232 508V422" fill="none" stroke="#8ea0cc" stroke-width="2" marker-end="url(#a)"/>
+<path d="M1448 508V422" fill="none" stroke="#8ea0cc" stroke-width="2" marker-end="url(#a)" stroke-dasharray="7 5"/>
+<path d="M30 355H14V690H38" fill="none" stroke="#8ea0cc" stroke-width="2" marker-end="url(#a)"/>
+<rect x="40" y="645" width="250" height="90" rx="14" fill="#141b30" stroke="#c084fc" stroke-width="2"/>
+<text x="165.0" y="684.0" font-size="21" fill="#e8ecf6" font-weight="700" text-anchor="middle">Validator</text>
+<text x="165.0" y="712.0" font-size="16" fill="#93a0bd" font-weight="400" text-anchor="middle">cross-checks signals</text>
+<rect x="355" y="645" width="250" height="90" rx="14" fill="#141b30" stroke="#c084fc" stroke-width="2"/>
+<text x="480.0" y="684.0" font-size="21" fill="#e8ecf6" font-weight="700" text-anchor="middle">Risk agent</text>
+<text x="480.0" y="712.0" font-size="16" fill="#93a0bd" font-weight="400" text-anchor="middle">writes assessment</text>
+<rect x="670" y="645" width="250" height="90" rx="14" fill="#141b30" stroke="#c084fc" stroke-width="2"/>
+<text x="795.0" y="684.0" font-size="21" fill="#e8ecf6" font-weight="700" text-anchor="middle">Brain agent</text>
+<text x="795.0" y="712.0" font-size="16" fill="#93a0bd" font-weight="400" text-anchor="middle">mitigations</text>
+<rect x="985" y="645" width="250" height="90" rx="14" fill="#141b30" stroke="#c084fc" stroke-width="2"/>
+<text x="1110.0" y="684.0" font-size="21" fill="#e8ecf6" font-weight="700" text-anchor="middle">Confidence</text>
+<text x="1110.0" y="712.0" font-size="16" fill="#93a0bd" font-weight="400" text-anchor="middle">rates the result</text>
+<rect x="1300" y="645" width="260" height="90" rx="14" fill="#141b30" stroke="#22c55e" stroke-width="2"/>
+<text x="1430.0" y="684.0" font-size="21" fill="#e8ecf6" font-weight="700" text-anchor="middle">Result</text>
+<text x="1430.0" y="712.0" font-size="16" fill="#93a0bd" font-weight="400" text-anchor="middle">score, reasons, route</text>
+<path d="M290 690H353" fill="none" stroke="#8ea0cc" stroke-width="2" marker-end="url(#a)"/>
+<path d="M605 690H668" fill="none" stroke="#8ea0cc" stroke-width="2" marker-end="url(#a)"/>
+<path d="M920 690H983" fill="none" stroke="#8ea0cc" stroke-width="2" marker-end="url(#a)"/>
+<path d="M1235 690H1298" fill="none" stroke="#8ea0cc" stroke-width="2" marker-end="url(#a)"/>
+<rect x="355" y="795" width="250" height="80" rx="14" fill="#141b30" stroke="#475569" stroke-width="2"/>
+<text x="480.0" y="829.0" font-size="21" fill="#e8ecf6" font-weight="700" text-anchor="middle">Groq LLM</text>
+<text x="480.0" y="857.0" font-size="16" fill="#93a0bd" font-weight="400" text-anchor="middle">language model</text>
+<rect x="40" y="795" width="250" height="80" rx="14" fill="#141b30" stroke="#475569" stroke-width="2"/>
+<text x="165.0" y="829.0" font-size="21" fill="#e8ecf6" font-weight="700" text-anchor="middle">Rule-based fallback</text>
+<text x="165.0" y="857.0" font-size="16" fill="#93a0bd" font-weight="400" text-anchor="middle">if the LLM is down</text>
+<path d="M480 735V793" fill="none" stroke="#8ea0cc" stroke-width="2" marker-end="url(#a)"/>
+<path d="M290 815L400 737" fill="none" stroke="#8ea0cc" stroke-width="2" marker-end="url(#a)" stroke-dasharray="7 5"/>
+<text x="40" y="950" font-size="16" fill="#93a0bd" font-weight="700" text-anchor="start">PRECAUTION MODE</text>
+<rect x="40" y="975" width="330" height="90" rx="14" fill="#141b30" stroke="#ef4444" stroke-width="2"/>
+<text x="205.0" y="1014.0" font-size="21" fill="#e8ecf6" font-weight="700" text-anchor="middle">Simulate threat</text>
+<text x="205.0" y="1042.0" font-size="16" fill="#93a0bd" font-weight="400" text-anchor="middle">POST /threat</text>
+<rect x="480" y="975" width="330" height="90" rx="14" fill="#141b30" stroke="#ef4444" stroke-width="2"/>
+<text x="645.0" y="1014.0" font-size="21" fill="#e8ecf6" font-weight="700" text-anchor="middle">Precaution agent</text>
+<text x="645.0" y="1042.0" font-size="16" fill="#93a0bd" font-weight="400" text-anchor="middle">threat simulation</text>
+<rect x="920" y="975" width="260" height="90" rx="14" fill="#141b30" stroke="#ef4444" stroke-width="2"/>
+<text x="1050.0" y="1014.0" font-size="21" fill="#e8ecf6" font-weight="700" text-anchor="middle">Reroutes</text>
+<text x="1050.0" y="1042.0" font-size="16" fill="#93a0bd" font-weight="400" text-anchor="middle">POST /reroute</text>
+<rect x="1290" y="975" width="270" height="90" rx="14" fill="#141b30" stroke="#22c55e" stroke-width="2"/>
+<text x="1425.0" y="1014.0" font-size="21" fill="#e8ecf6" font-weight="700" text-anchor="middle">World map</text>
+<text x="1425.0" y="1042.0" font-size="16" fill="#93a0bd" font-weight="400" text-anchor="middle">alternative routes</text>
+<path d="M370 1020H478" fill="none" stroke="#8ea0cc" stroke-width="2" marker-end="url(#a)"/>
+<path d="M810 1020H918" fill="none" stroke="#8ea0cc" stroke-width="2" marker-end="url(#a)"/>
+<path d="M1180 1020H1288" fill="none" stroke="#8ea0cc" stroke-width="2" marker-end="url(#a)"/>
+<text x="40" y="1140" font-size="17" fill="#93a0bd" font-weight="400" text-anchor="start">Solid arrows: main flow.  Dashed arrows: live updates, optional source or fallback.</text>
+</svg>
